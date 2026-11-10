@@ -259,7 +259,7 @@ Components can be called as macros:
 
 - `hmpoAutocomplete(ctx, params, base)`: Wraps the X-GOV.UK autocomplete for generic item lists, with HMPO labels, hints, validation errors and context-based selected values. Supports `type: 'autocomplete'` field rendering. See [Autocomplete usage](#autocomplete-usage) for configuration, locale strings and defaults.
 
-- `hmpoText(ctx, params, base)`: Generates a text input or textarea field, handling labels, prefixes, error messages, accessibility attributes, validation rules, and optional no-past restrictions.
+- `hmpoText(ctx, params, base)`: Generates a text input or textarea field, handling labels, prefixes, error messages, accessibility attributes, validation rules, and optional no-past restrictions. Set `params.disableMaxlengthAttribute` to `true` to omit the HTML `maxlength` attribute while keeping the `maxlength` validator and its error message; this is `false` by default.
 
 - `hmpoTextarea(ctx, params, base)`: Creates a textarea input by reusing `hmpoText`, setting the input type to `textarea` and applying a `govuk-!-width-three-quarters` class for styling and consistency.
 
